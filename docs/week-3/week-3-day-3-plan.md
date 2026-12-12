@@ -98,9 +98,9 @@ The scripted `AIMessage`s carry `tool_calls=[...]` and `usage_metadata={...}`, s
 
 ## Part C — Measuring every engine
 
-### C0. Before measuring: pick the model (added 2026-12-12)
+### C0. Before measuring: the model (decided 2026-12-12)
 
-Newer Claude models have shipped since this plan was written (see "Technology Update Notes — December 2026" in `learning-plan-final-December.md`). `Settings.anthropic_model` is still `claude-sonnet-5`. Before any measurement run: check current model names and pricing on Anthropic's pricing page, decide the model for the engines under test (and a different, stronger one for any judge), update `model_pricing.py`, and run **all** engines on the same model. Ask before spending on real API calls.
+The project default is now `claude-haiku-5-5` (see "Technology Update Notes — December 2026" in `learning-plan-final-December.md`). Run **all** engines on it, and re-run rather than reuse the Week 3 README numbers (Haiku 4.5). Haiku 5.5 pricing is tiered per request and `model_pricing.py` is flat, so costs are under-estimated for requests over 100K tokens; check Anthropic's pricing page. Still to decide: a different, stronger model for any LLM judge. Ask before spending on real API calls.
 
 ### C1. The test PRs
 

@@ -62,7 +62,7 @@ class Settings(BaseSettings):
     # needs a code change (and a redeploy) every time a newer model comes
     # out, just to use it. `environment`'s three values are genuinely fixed
     # by this project's own logic; a model name isn't this project's to fix.
-    anthropic_model: str = "claude-sonnet-5"
+    anthropic_model: str = "claude-haiku-5-5"
 
 
 # Summary: returns the app's single validated Settings instance, building
