@@ -21,6 +21,14 @@ _PRICE_PER_MILLION_TOKENS: dict[str, tuple[float, float]] = {
     "claude-sonnet-5": (3.00, 15.00),
     "claude-sonnet-4-6": (3.00, 15.00),
     "claude-haiku-4-5": (1.00, 5.00),
+    # Haiku 5.5 is TIERED PER REQUEST: $0.10/$0.50 for prompts up to 100K
+    # tokens, but $0.50/$2.50 for EVERY token in a request whose prompt
+    # exceeds 100K (a cliff, not a marginal rate). This table is a flat
+    # (input, output) pair and estimate_cost_usd only sees totals summed over
+    # a whole review, so it prices at the cheap tier. A review with any
+    # request over 100K tokens is therefore UNDER-estimated. Figures are from
+    # third-party summaries (2026-12-12); confirm on Anthropic's pricing page.
+    "claude-haiku-5-5": (0.10, 0.50),
 }
 
 # Sorted longest-name-first so a prefix match below picks the more
