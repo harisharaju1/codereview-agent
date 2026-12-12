@@ -16,6 +16,15 @@ This file is a refresh of `learning-plan-final-September.md`, carrying forward e
 
 **Hiring picture (December tracker, 39 AI companies, public postings):** forward-deployed titles up ~10%, applied-AI up ~8%, inference and robotics titles down. Read as: employers want people who ship and operate AI features, which is what this plan's projects (and Month 5's eval dashboard in particular) demonstrate. No plan change.
 
+**Career targets: Claude Certified Architect and Bengaluru GCCs (researched 2026-12-12).** Findings are from third-party sources (recruiters, consultancies, exam-prep sites) that sometimes disagree; Anthropic's official exam guide was not found, so confirm details on Anthropic's certification page or the Partner Academy portal.
+- *Claude Certified Architect – Foundations (CCA-F):* reportedly 60 scenario-based questions, 120 minutes, proctored, 720/1000 to pass, five domains. **Access is the catch:** two sources say registration is limited to Claude Partner Network organizations, so a solo learner may not be able to sit it yet. Overlap with this plan is strong (tool-use agent loops, multi-agent orchestration, context management, cost tracking, fallbacks, evals, MCP, injection defense). Gaps: prompt caching (currently only a "next experiment" in the README), Claude platform features such as the Agent SDK and context management, and scenario-style architecture trade-off questions (Month 4 helps).
+- *Bengaluru GCCs:* roughly two-thirds of new GCC roles in India reportedly call for AI skills, and backend engineers are the most common route into GenAI Developer/Architect roles (Zinnov). One sample posting asks for an independently delivered, production-grade AI application end to end, which is what this plan's projects show. The hiring bar is moving toward demonstrable skills and certifications. Gaps relative to what GCC postings list: Azure/GCP exposure (plan is AWS-only), Java/.NET (an existing strength: 8 years of C#/.NET, so say so), frontend weight (only Month 5), and cybersecurity.
+- *Adjustments:*
+  1. Run the **prompt-caching experiment** during Week 3 Day 3 or Day 4. It serves the cert, the cost story, and the README's open question.
+  2. **Confirm CCA-F eligibility** before spending study time on it.
+  3. **Start applying to GCCs after Week 3**, once the async, checkpointed version exists, rather than waiting for Month 5.
+  4. Consider a small Azure or GCP touchpoint (for example, deploy one project's container there) in a later month. Optional, and only if time allows.
+
 **Not re-checked this round:** `uv`, FastAPI, the LocalStack/ElasticMQ note for Day 5, and everything in Months 3–5. Check those when their week starts.
 
 ---
